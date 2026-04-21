@@ -1,1 +1,1 @@
-Register Feature B
+Register Fature A & B
